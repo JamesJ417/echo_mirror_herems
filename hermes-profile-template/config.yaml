@@ -1,0 +1,11 @@
+model:
+  default: gpt-5.5
+  provider: openai-codex
+  base_url: https://chatgpt.com/backend-api/codex
+
+agent:
+  reasoning_effort: medium
+  tool_use_enforcement: auto
+
+toolsets:
+- hermes-cli

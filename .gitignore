@@ -1,0 +1,22 @@
+# Secrets — never commit
+.env
+.env.local
+*.env
+auth.json
+*.token
+
+# Obsidian local state (per-user, not portable)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# OS detritus
+.DS_Store
+Thumbs.db
+
+# Editor scratch
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
