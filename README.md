@@ -58,8 +58,8 @@ A Christian-Leadership lens is built in as one of the default domain models. It 
 ## Quick Start
 
 ```bash
-git clone https://github.com/JamesJ417/decision-mirror
-cd decision-mirror
+git clone https://github.com/JamesJ417/echo_mirror_herems
+cd echo_mirror_herems
 ./setup.sh
 ```
 

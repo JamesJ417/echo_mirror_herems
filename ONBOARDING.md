@@ -19,8 +19,8 @@ hermes profile list
 ## 1. Clone and run setup
 
 ```bash
-git clone https://github.com/JamesJ417/decision-mirror
-cd decision-mirror
+git clone https://github.com/JamesJ417/echo_mirror_herems
+cd echo_mirror_herems
 ./setup.sh
 ```
 
